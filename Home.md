@@ -3,6 +3,6 @@ Welcome to the FF4-ModTools wiki!
 
 # Known Formats
 
-- MASS
+- [MASS](MASS-File-Format)
 - XBN
 - Lz
