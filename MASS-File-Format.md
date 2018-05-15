@@ -1,4 +1,4 @@
-**MASS** Files are archives that store multiple like-files as a single unit. They do not use any compression, but the individual files usually are compressed. Dcimals are stored in big-endian format
+**MASS** Files are archives that store multiple like-files as a single unit. They do not use any compression, but the individual files usually are compressed.
 
 Normally the extension for MASS files is `.dat`
 
@@ -14,8 +14,8 @@ The file header consists of 40 byte blocks repeated 'file count' amount of times
 
 | offset 	| Length 	| Name                               	| Type    	|
 |--------	|--------	|------------------------------------	|---------	|
-| 0      	| 4      	| Offset (Relative to End of Header) 	| Decimal 	|
-| 4      	| 4      	| File Length                        	| Decimal 	|
+| 0      	| 4      	| Offset (Relative to End of Header) 	| Decimal (BigE)|
+| 4      	| 4      	| File Length                        	| Decimal (BigE)|
 | 8      	| 32     	| Filename                           	| ASCII   	|
 
 The file name spans a constant 32 bytes. If it is shorter, the remaining bytes are filled with 0x00.
