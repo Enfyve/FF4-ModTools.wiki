@@ -12,11 +12,13 @@ The file count determines the size of the header. Each file definition is 40 byt
 
 The file header consists of 40 byte blocks repeated 'file count' amount of times.
 
-| offset 	| Length 	| Name                               	| Type    	|
+| Offset 	| Length 	| Name                               	| Type    	|
 |--------	|--------	|------------------------------------	|---------	|
-| 0      	| 4      	| Offset (Relative to End of Header) 	| Decimal (BigE)|
-| 4      	| 4      	| File Length                        	| Decimal (BigE)|
+| 0      	| 4      	| Offset (Relative to End of Header) 	| Decimal (BE*) |
+| 4      	| 4      	| File Length                        	| Decimal (BE*) |
 | 8      	| 32     	| Filename                           	| ASCII   	|
+
+_* Big Endian_
 
 The file name spans a constant 32 bytes. If it is shorter, the remaining bytes are filled with 0x00.
 
