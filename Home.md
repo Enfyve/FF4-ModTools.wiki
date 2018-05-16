@@ -5,4 +5,4 @@ Welcome to the FF4-ModTools wiki!
 
 - [MASS](MASS-File-Format)
 - XBN
-- Lz
+- [Lz](LZ-File-Format)
